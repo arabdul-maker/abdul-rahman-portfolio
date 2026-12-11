@@ -3,6 +3,11 @@ import Image from "next/image";
 import { FileText } from "lucide-react";
 import HeroScene from "./scene";
 
+const LINKEDIN_URL =
+  "https://www.linkedin.com/in/abdul-rahman-7a6498284/";
+
+const GITHUB_URL = "https://github.com/arabdul-maker";
+
 const projects = [
   {
     number: "01",
@@ -179,7 +184,7 @@ export default function Home() {
           className="header-cta"
           href="/Abdul%20Rahman%20Resume.pdf"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
           <FileText size={15} />
           Resume ↗
@@ -225,7 +230,7 @@ export default function Home() {
               className="button button-secondary"
               href="/Abdul%20Rahman%20Resume.pdf"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               <FileText size={16} />
               View resume
@@ -234,17 +239,17 @@ export default function Home() {
 
           <div className="hero-socials">
             <a
-              href="https://github.com/arabdul-maker"
+              href={GITHUB_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               GitHub ↗
             </a>
 
             <a
-              href="https://www.linkedin.com/in/abdul-rahman-7a6498284/"
+              href={LINKEDIN_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               LinkedIn ↗
             </a>
@@ -254,7 +259,6 @@ export default function Home() {
         </div>
 
         <div className="hero-visual">
-          {/* THREE.JS 3D BACKGROUND */}
           <HeroScene />
 
           <div className="orbit orbit-one" />
@@ -505,9 +509,9 @@ export default function Home() {
 
           <a
             className="text-link"
-            href="https://github.com/arabdul-maker"
+            href={GITHUB_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             All repositories ↗
           </a>
@@ -541,7 +545,7 @@ export default function Home() {
                     className="project-link"
                     href={project.github}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
                     View code ↗
                   </a>
@@ -556,7 +560,7 @@ export default function Home() {
                     className="project-link project-link-demo"
                     href={project.demo}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
                     Live project ↗
                   </a>
@@ -689,18 +693,18 @@ export default function Home() {
 
             <a
               className="button button-secondary"
-              href="https://www.linkedin.com/in/abdul-rahman-7a6498284/"
+              href={LINKEDIN_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               LinkedIn ↗
             </a>
 
             <a
               className="button button-secondary"
-              href="https://github.com/arabdul-maker"
+              href={GITHUB_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               GitHub ↗
             </a>
@@ -727,6 +731,26 @@ export default function Home() {
         </a>
 
         <p>Built with curiosity, code and consistency.</p>
+
+        <div className="footer-socials">
+          <a
+            href={LINKEDIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abdul Rahman on LinkedIn"
+          >
+            LinkedIn ↗
+          </a>
+
+          <a
+            href={GITHUB_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abdul Rahman on GitHub"
+          >
+            GitHub ↗
+          </a>
+        </div>
 
         <a href="#home" className="back-to-top">
           Back to top ↑
